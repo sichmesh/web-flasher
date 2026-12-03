@@ -10,6 +10,59 @@
       "en": "LoRa 433 + 868 · GPS · keyboard",
       "ua": "LoRa 433 + 868 · GPS · клавіатура"
     },
-    "releases": []
+    "releases": [
+      {
+        "version": "2.0.0-beta.14",
+        "channel": "beta",
+        "manifest": "/firmware/sich-s3/2.0.0-beta.14/manifest.json",
+        "notes": {
+          "en": [
+            "Heltec V4 with the SICH Mesh app",
+            "Chats: the open network, ours, private",
+            "Delete a chat or clear its history",
+            "The chip key only together with a PIN"
+          ],
+          "ua": [
+            "Heltec V4 із застосунком SICH Mesh",
+            "Чати: відкрита мережа, наша, особисті",
+            "Видалити чат або очистити історію",
+            "Ключ у чипі лише разом із PIN"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "heltec-v4",
+    "name": "Heltec V4",
+    "vendor": "Heltec",
+    "chip": "esp32-s3",
+    "reference": false,
+    "image": "/devices/heltec-v4.webp",
+    "specs": {
+      "en": "LoRa 868 · OLED · the SICH Mesh app over Bluetooth",
+      "ua": "LoRa 868 · OLED · застосунок SICH Mesh по Bluetooth"
+    },
+    "releases": [
+      {
+        "version": "2.0.0-beta.14",
+        "channel": "beta",
+        "manifest": "/firmware/heltec-v4/2.0.0-beta.14/manifest.json",
+        "notes": {
+          "en": [
+            "Heltec V4 with the SICH Mesh app",
+            "Chats: the open network, ours, private",
+            "Delete a chat or clear its history",
+            "The chip key only together with a PIN"
+          ],
+          "ua": [
+            "Heltec V4 із застосунком SICH Mesh",
+            "Чати: відкрита мережа, наша, особисті",
+            "Видалити чат або очистити історію",
+            "Ключ у чипі лише разом із PIN"
+          ]
+        }
+      }
+    ]
   }
 ]
