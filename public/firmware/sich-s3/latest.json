@@ -1,20 +1,16 @@
 {
   "variant": "s3",
-  "version": "2.0.0-beta.14",
-  "url": "https://flasher.sichmesh.org/firmware/sich-s3/2.0.0-beta.14/sich-s3-2.0.0-beta.14.sfw",
-  "size": 2837136,
+  "version": "2.0.0-beta.15",
+  "url": "https://flasher.sichmesh.org/firmware/sich-s3/2.0.0-beta.15/sich-s3-2.0.0-beta.15.sfw",
+  "size": 2841504,
   "notes": {
     "en": [
-      "Heltec V4 with the SICH Mesh app",
-      "Chats: the open network, ours, private",
-      "Delete a chat or clear its history",
-      "The chip key only together with a PIN"
+      "Firmware update through the SICH Mesh app",
+      "Heltec V4: updates from the phone, no cable"
     ],
     "uk": [
-      "Heltec V4 із застосунком SICH Mesh",
-      "Чати: відкрита мережа, наша, особисті",
-      "Видалити чат або очистити історію",
-      "Ключ у чипі лише разом із PIN"
+      "Оновлення прошивки через застосунок SICH Mesh",
+      "Heltec V4: оновлення з телефона, без кабелю"
     ]
   }
 }

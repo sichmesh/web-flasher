@@ -12,6 +12,21 @@
     },
     "releases": [
       {
+        "version": "2.0.0-beta.15",
+        "channel": "beta",
+        "manifest": "/firmware/sich-s3/2.0.0-beta.15/manifest.json",
+        "notes": {
+          "en": [
+            "Firmware update through the SICH Mesh app",
+            "Heltec V4: updates from the phone, no cable"
+          ],
+          "ua": [
+            "Оновлення прошивки через застосунок SICH Mesh",
+            "Heltec V4: оновлення з телефона, без кабелю"
+          ]
+        }
+      },
+      {
         "version": "2.0.0-beta.14",
         "channel": "beta",
         "manifest": "/firmware/sich-s3/2.0.0-beta.14/manifest.json",
@@ -44,6 +59,21 @@
       "ua": "LoRa 868 · OLED · застосунок SICH Mesh по Bluetooth"
     },
     "releases": [
+      {
+        "version": "2.0.0-beta.15",
+        "channel": "beta",
+        "manifest": "/firmware/heltec-v4/2.0.0-beta.15/manifest.json",
+        "notes": {
+          "en": [
+            "Firmware update through the SICH Mesh app",
+            "Heltec V4: updates from the phone, no cable"
+          ],
+          "ua": [
+            "Оновлення прошивки через застосунок SICH Mesh",
+            "Heltec V4: оновлення з телефона, без кабелю"
+          ]
+        }
+      },
       {
         "version": "2.0.0-beta.14",
         "channel": "beta",
