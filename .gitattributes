@@ -1,0 +1,3 @@
+# The release files are signed byte for byte (tools/make_release.py in sich-firmware):
+# git must never change their line endings or anything else in them.
+public/firmware/** -text
